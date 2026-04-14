@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    background-color: rgb(85, 168, 168);
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+.card{
+    height: 450px;
+    width: 300px;
+    background-color: white;
+    border-radius: 1rem;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    overflow: hidden;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+.card img{
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 1rem;
+}
+.card .name{
+    font-size: 33px;
+}
+.card .status{
+    font-size: 29px;
+    color: red;
+}
+.card button{
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: rgb(33, 103, 77);
+    font-size: 15px;
+    color: white;
+    font-weight: 500px;
+}
+.card .checked{
+    color: green;
+}
